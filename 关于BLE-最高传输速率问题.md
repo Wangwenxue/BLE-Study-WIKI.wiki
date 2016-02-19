@@ -1,0 +1,1 @@
+https://atmosphere.anaren.com/wiki/Data_rates_using_BLE  
