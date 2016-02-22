@@ -15,6 +15,9 @@ Double the power = 3 dB increase
 2. Co-channel interference（CCI）同信道
   adjacent channel rejection (ACR) 邻近信道
 
+Adjacent channel rejection (ACR) is an important parameter for any radio receiver. It is a measure of how well a
+receiver performs on its frequency channel when there is an interfering system in the vicinity operating on a nearby
+channel.
 
 
 
